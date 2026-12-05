@@ -36,7 +36,7 @@ def vaadinRuntime = configurations.runtimeClasspath.incoming.artifactView {
 
 def expectedVaadinBomChecksum = providers.gradleProperty('map.offlineRepo').isPresent()
         // assembleOfflineRepository writes a deterministic dependency-only BOM POM.
-        ? '6d1cfbb7305e1e32ec9513cb50706ae7a269ddcd9985f27512f2838b1976c7d6'
+        ? '1d09d4c6af97bc39ce17d497e11677c9538ac143b0395938793618ca32509ac9'
         : '5180af32975d24c7d338c63d4261f4b0aa4b920e39682dc9ee083e745eb27ac9'
 
 def verifyVaadinDependency = tasks.register('verifyVaadinDependency') {

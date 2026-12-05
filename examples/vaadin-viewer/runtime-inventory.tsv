@@ -1,52 +1,52 @@
-# Exact external JAR graph reviewed for the G18-050 application on 2026-08-09.
+# Exact external JAR graph reviewed for the G18-050 application on 2026-12-04.
 # scope	coordinate	file	SHA-256	approved license
-production	org.springframework.boot:spring-boot-starter-webmvc:4.1.0	spring-boot-starter-webmvc-4.1.0.jar	49686a49412712d7440edd7e4f7fe7f6e75b63d68a11a275a50b5eca902dfaec	Apache-2.0
+production	org.springframework.boot:spring-boot-starter-webmvc:4.1.3	spring-boot-starter-webmvc-4.1.3.jar	4aebde07f1ce6b0fb542da202b7f1b9bcbbd8e0f6bdef8b0f1e8e217fb07629a	Apache-2.0
 production	com.vaadin:vaadin-spring:25.2.4	vaadin-spring-25.2.4.jar	4e87d974825c28a20322efe39fce6fa9ccc0313c1e7ecbe9102e7e0bb51be9c8	Apache-2.0
-production	org.springframework.boot:spring-boot-webmvc:4.1.0	spring-boot-webmvc-4.1.0.jar	ab21735a550cbfefaa4ad6ffbb1a891592580ef05ad729cd2025bc0245862b55	Apache-2.0
-production	org.springframework:spring-webmvc:7.0.8	spring-webmvc-7.0.8.jar	48f7e1e2d0d46e98ed3fa30d5a64cb1f7ed2aa339a82edcd87289ed8ff216f04	Apache-2.0
-production	org.springframework:spring-websocket:7.0.8	spring-websocket-7.0.8.jar	5127c9bd1d565b9081b07743496c892424a19e2f42a81ec1480cbc98fb3dd2a5	Apache-2.0
-production	org.springframework.boot:spring-boot-http-converter:4.1.0	spring-boot-http-converter-4.1.0.jar	f82c8913ea17a60630a5d26fa006cf79f28c7d920dbbef8760f5bc7053706fea	Apache-2.0
-production	org.springframework.boot:spring-boot-starter-jackson:4.1.0	spring-boot-starter-jackson-4.1.0.jar	4214c534cca5c7c7e1cf92db90f178a3dffdede503fb68ac3c0dd905f331431f	Apache-2.0
-production	org.springframework.boot:spring-boot-starter-tomcat:4.1.0	spring-boot-starter-tomcat-4.1.0.jar	3e8cbd141ee6f4f2acfaf6320f1951307816f086de426d08eac19ef4a57d7e90	Apache-2.0
-production	org.springframework.boot:spring-boot-starter:4.1.0	spring-boot-starter-4.1.0.jar	40352b3fc0834d5830f66d40100fc8afa8ac73e24a134c7779bd42b72f2d6506	Apache-2.0
-production	org.springframework.boot:spring-boot-autoconfigure:4.1.0	spring-boot-autoconfigure-4.1.0.jar	0fcaa3050ba835ca6b3879f81cd48dc590a6262f53bbf10d2a95c70bf7c048ac	Apache-2.0
-production	org.springframework.boot:spring-boot-jackson:4.1.0	spring-boot-jackson-4.1.0.jar	10b6e63a40b257168854093f413eaab8b8a9afb7e989fcc7f6732b42c3f173d1	Apache-2.0
-production	org.springframework.boot:spring-boot-servlet:4.1.0	spring-boot-servlet-4.1.0.jar	5f694a7c6c357a87032bc92db0e7e0e03b64010f77892e5992c86b10f568a5ae	Apache-2.0
-production	org.springframework.boot:spring-boot-starter-tomcat-runtime:4.1.0	spring-boot-starter-tomcat-runtime-4.1.0.jar	135fa0b7a4232c64b975f348cab39e2259d36a18e14768f5f213147a4febf68d	Apache-2.0
-production	org.springframework.boot:spring-boot-tomcat:4.1.0	spring-boot-tomcat-4.1.0.jar	011e662eb6f9f4a80c5dacf914cfca8a25a33fcd753736ec453dcf701337dd24	Apache-2.0
-production	org.springframework.boot:spring-boot-web-server:4.1.0	spring-boot-web-server-4.1.0.jar	a8541ccbd29f5a8db7e6092fa83463aa4d1c002fac07b8b5babe118ad6c4a3d3	Apache-2.0
-production	org.springframework.boot:spring-boot:4.1.0	spring-boot-4.1.0.jar	b23951a3a7f867e38db4729b8594e1b72374516f386b1dd9cf4d5317d6d3f91f	Apache-2.0
-production	org.springframework:spring-context:7.0.8	spring-context-7.0.8.jar	1eb7d552414ebac00e30ab3e809138d810785f6d2c4271db77cdf0181f308f19	Apache-2.0
-production	org.springframework:spring-expression:7.0.8	spring-expression-7.0.8.jar	3c97c38ab59c77ee886e08ccf8096f6bb58a1245f68dfed7a40e93f41c435f9a	Apache-2.0
+production	org.springframework.boot:spring-boot-webmvc:4.1.3	spring-boot-webmvc-4.1.3.jar	3685f992eeba5f915f97410917d6acabae15307f511797f6e3e195196b3597b9	Apache-2.0
+production	org.springframework:spring-webmvc:7.0.11	spring-webmvc-7.0.11.jar	9dea3c2a55aae6e7b340e1bf31e673418032c1cbd743876d7d5f948284fbfe81	Apache-2.0
+production	org.springframework:spring-websocket:7.0.11	spring-websocket-7.0.11.jar	db2a89e5f4ae0a5abf37f2fe6c94e6798d764afcec1f3a1d244634a198cc05e7	Apache-2.0
+production	org.springframework.boot:spring-boot-http-converter:4.1.3	spring-boot-http-converter-4.1.3.jar	54508ff8bc9e02bff36fc96e9f03048319b08fdcebe290a8ce2f49a7d125f117	Apache-2.0
+production	org.springframework.boot:spring-boot-starter-jackson:4.1.3	spring-boot-starter-jackson-4.1.3.jar	d7d402ea0433c023123f914232a316ac2b8e7cdb83a2e9ba7ce7cc1cbf902eef	Apache-2.0
+production	org.springframework.boot:spring-boot-starter-tomcat:4.1.3	spring-boot-starter-tomcat-4.1.3.jar	8254541e29dbccbcc7751ab0f3b467d35280e3acb43ff135e1321f300d443b84	Apache-2.0
+production	org.springframework.boot:spring-boot-starter:4.1.3	spring-boot-starter-4.1.3.jar	45856bf102fc8fa041cbdb17aef0c71aa7baf5f2688bd0eb0281225b086a05eb	Apache-2.0
+production	org.springframework.boot:spring-boot-autoconfigure:4.1.3	spring-boot-autoconfigure-4.1.3.jar	a45f5698ccae10f0ea0172573c6751d3c2841930e6f086b8f7528d6db3283ddd	Apache-2.0
+production	org.springframework.boot:spring-boot-jackson:4.1.3	spring-boot-jackson-4.1.3.jar	5d85b641332719ea095065c4f42d1836a42a9ea5260ed67304802463c1117eb5	Apache-2.0
+production	org.springframework.boot:spring-boot-servlet:4.1.3	spring-boot-servlet-4.1.3.jar	bfcf98c839da37e0f905880ba26e98b32e0ba3b13fe691e2cbe98f6fb7d41be0	Apache-2.0
+production	org.springframework.boot:spring-boot-starter-tomcat-runtime:4.1.3	spring-boot-starter-tomcat-runtime-4.1.3.jar	58cbbdbd871d8f8ef191f06ec99cff9413cc196fd9082650dd705f7fdd6763f7	Apache-2.0
+production	org.springframework.boot:spring-boot-tomcat:4.1.3	spring-boot-tomcat-4.1.3.jar	fcc51916be1d08acb2ac03a9eaa38527420448109a4fc5837fc7ee5896558816	Apache-2.0
+production	org.springframework.boot:spring-boot-web-server:4.1.3	spring-boot-web-server-4.1.3.jar	efd454eb0e0d72d0bb257f94b926bd7bb0c87d5aa79ac5dab33a174e49165a56	Apache-2.0
+production	org.springframework.boot:spring-boot:4.1.3	spring-boot-4.1.3.jar	1eb27b4956c06c672c38e5beccf0e19154cf2dc7fa082ad4901e6bd8c530d3e8	Apache-2.0
+production	org.springframework:spring-context:7.0.11	spring-context-7.0.11.jar	23a1e8889b4e17acdac8b56011abe6bb760e5450fe6e2e6954cbeca7d1a2a09d	Apache-2.0
+production	org.springframework:spring-expression:7.0.11	spring-expression-7.0.11.jar	a01dcd8612b8312bcc11eddfa55c0ef8f099b3e85604797d426cfd1d226eb9bc	Apache-2.0
 production	org.yaml:snakeyaml:2.6	snakeyaml-2.6.jar	c8f7a98e7394adda02f6317249710e4d1b4c7a25aa8c7eace0c2eea52eb8bf85	Apache-2.0
-production	org.springframework.boot:spring-boot-starter-logging:4.1.0	spring-boot-starter-logging-4.1.0.jar	73a6a42d2b6a589bd722aa107800829d0b20b731d94135f53c4b744db8beafbf	Apache-2.0
-production	org.apache.logging.log4j:log4j-to-slf4j:2.25.4	log4j-to-slf4j-2.25.4.jar	d7b78fc0aaaa5e8ada388b29d718b0ab187e512965bed0b259bb4ab299f13db2	Apache-2.0
-production	org.apache.logging.log4j:log4j-api:2.25.4	log4j-api-2.25.4.jar	c4b642a7f047275215de117e0e3847eb2c7711d84a0aa7433e7b3c096daf341d	Apache-2.0
+production	org.springframework.boot:spring-boot-starter-logging:4.1.3	spring-boot-starter-logging-4.1.3.jar	a9d28c4523813c11cd87e87221eca740e78a35f97657126dc0ae1ee8b4363ea7	Apache-2.0
+production	org.apache.logging.log4j:log4j-to-slf4j:2.25.5	log4j-to-slf4j-2.25.5.jar	b68e8b47342dbc9b35644a14fe2efc0b7bf18da703910cd05ad5501ffe07bba1	Apache-2.0
+production	org.apache.logging.log4j:log4j-api:2.25.5	log4j-api-2.25.5.jar	64777f73ea0b3104c04eb82befbdccc30a425a19e83ad06cb2f93aa303511863	Apache-2.0
 production	com.vaadin:flow-client:25.2.4	flow-client-25.2.4.jar	2781489748e717c1e1136cc2f2ab65a296f4f6a3fe5d3c1e3b2122c06ef2beda	Apache-2.0
 production	com.vaadin:flow-server:25.2.4	flow-server-25.2.4.jar	0bc39676491e2c5e32e752b89c4491ad7a3e00be08ec6aa460538f372e042ebb	Apache-2.0
 production	org.jsoup:jsoup:1.22.2	jsoup-1.22.2.jar	596785996d3c6df16f544c232d10a9a1d88783b2a4740cf5251cb616f2be704d	MIT
 production	com.vaadin:flow-push:25.2.4	flow-push-25.2.4.jar	ca44d7d4a27e819708643c65ecfc133c12afeefbe679a6d4f6a312543b26c48b	Apache-2.0
 production	com.vaadin.external.atmosphere:atmosphere-runtime:3.0.5.slf4jvaadin1	atmosphere-runtime-3.0.5.slf4jvaadin1.jar	4dfa763a8c284bff0e1577969f98d976fdc76ad8876094a5c43d94baada41d98	Apache-2.0 OR CDDL-1.0
-production	ch.qos.logback:logback-classic:1.5.35	logback-classic-1.5.35.jar	1a0ba277c4d177862731c820099913013255892c79e05b5371307f174f089878	EPL-1.0 OR LGPL-2.1
-production	org.slf4j:jul-to-slf4j:2.0.18	jul-to-slf4j-2.0.18.jar	cbb7d1aaaa9e871eb1a06594abd911bf97027152976edf1edc315be75239204e	MIT
-production	org.slf4j:slf4j-api:2.0.18	slf4j-api-2.0.18.jar	44508fd1576500688c790b190acdd16fec4f8c79a3e0b900afd70503cf055f55	MIT
-production	org.springframework:spring-web:7.0.8	spring-web-7.0.8.jar	4d4ed7ecb0453d25d735ea27d025ea36b003c3d29cb7d006bedd6d5188a2f5c0	Apache-2.0
-production	org.springframework:spring-aop:7.0.8	spring-aop-7.0.8.jar	1178f039e087884174e2affc46e484f4a8bd7f2a4e011d33dd9137709f740f80	Apache-2.0
-production	org.springframework:spring-beans:7.0.8	spring-beans-7.0.8.jar	6ec2e361a8872a71d8b1ff66f1bcb8cfa29fcc437931998919da7cecfb59b45b	Apache-2.0
-production	org.hibernate.validator:hibernate-validator:9.1.0.Final	hibernate-validator-9.1.0.Final.jar	4dea20c780d12e8ad6e1fe7d695460af74f8668df9eb58910991919194412188	Apache-2.0
+production	ch.qos.logback:logback-classic:1.5.38	logback-classic-1.5.38.jar	afb439c61fa287c9e1925523b13baab03617e724406a389d48b61c2c3e46b700	EPL-1.0 OR LGPL-2.1
+production	org.slf4j:jul-to-slf4j:2.0.20	jul-to-slf4j-2.0.20.jar	062249d0677a0e08039120a2292a8db064c69d04282bf562af2e54c53ff06976	MIT
+production	org.slf4j:slf4j-api:2.0.20	slf4j-api-2.0.20.jar	7e1446499b359675d8aabe6af2de86b85e72ae8a2a932c0b40d0e5ba57097439	MIT
+production	org.springframework:spring-web:7.0.11	spring-web-7.0.11.jar	04844c4992ea921b9da879fbdcab93de2936a69c89682d840c115d4a6bb45fb7	Apache-2.0
+production	org.springframework:spring-aop:7.0.11	spring-aop-7.0.11.jar	28d59e3ae4a1ee80732afec263e5d8f491e7afd3e4a99afeadba01ff912dc211	Apache-2.0
+production	org.springframework:spring-beans:7.0.11	spring-beans-7.0.11.jar	3e9e2d03bae9f4b728e776ce08e5a17dcdf88cf6b1dcd0ce2a9ecd98f36bac68	Apache-2.0
+production	org.hibernate.validator:hibernate-validator:9.1.6.Final	hibernate-validator-9.1.6.Final.jar	cfd28c001c726db7a4ff68c25c8cfe4cf85af067cb068fca539c33d492339ff6	Apache-2.0
 production	org.jboss.logging:jboss-logging:3.6.3.Final	jboss-logging-3.6.3.Final.jar	7c12ee575508f81e22b1db9334b969d0ec54ef0fd1dcba24eeab1a44235fc366	Apache-2.0
-production	org.springframework:spring-core:7.0.8	spring-core-7.0.8.jar	726ba2a5130833644bdf267a55ff26e1f52e8dcc9aa1ffa06904ca9c14619f25	Apache-2.0
-production	io.micrometer:micrometer-observation:1.17.0	micrometer-observation-1.17.0.jar	2fc95a327578d3b2a81c3ff40e646a4a21e46b0153ccbbf91690142bf80d9661	Apache-2.0
-production	io.micrometer:micrometer-commons:1.17.0	micrometer-commons-1.17.0.jar	03919dc71e2417ec4b5c254c4ba924963c972e124190f73cdcb68ed51c6eede6	Apache-2.0
-production	org.jspecify:jspecify:1.0.0	jspecify-1.0.0.jar	1fad6e6be7557781e4d33729d49ae1cdc8fdda6fe477bb0cc68ce351eafdfbab	Apache-2.0
+production	org.springframework:spring-core:7.0.11	spring-core-7.0.11.jar	0a062b6d1a31b75edb016f79ddb0c70387aa3b5331de0a3b768a70ed3e3aaf26	Apache-2.0
+production	io.micrometer:micrometer-observation:1.17.3	micrometer-observation-1.17.3.jar	d8dfb7b9af14fe0765c2ca69f7348a3e6d1821bdf0162bcd66441f81f1d65112	Apache-2.0
+production	io.micrometer:micrometer-commons:1.17.3	micrometer-commons-1.17.3.jar	2ac34ae35353e5ee6615dbb33988ef3c21c7374f99d38752292b0886d9a633da	Apache-2.0
+production	org.jspecify:jspecify:1.0.1	jspecify-1.0.1.jar	070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66	Apache-2.0
 production	jakarta.validation:jakarta.validation-api:3.1.1	jakarta.validation-api-3.1.1.jar	63ce00156388c365f3ac1be71fcfaf114682fc0c452020b5df6e7ec236e142ab	EPL-2.0 OR GPL-2.0-with-classpath-exception
-production	tools.jackson.core:jackson-databind:3.1.7	jackson-databind-3.1.7.jar	48c781de87e2016e1f0d973748a27130f11643e7ac080173f40e2d9669d84be3	Apache-2.0
-production	tools.jackson.core:jackson-core:3.1.7	jackson-core-3.1.7.jar	7608c367fd8a92666d28711519599543c180298259963184ce04d2947a8f71e7	Apache-2.0
-production	org.apache.tomcat.embed:tomcat-embed-websocket:11.0.24	tomcat-embed-websocket-11.0.24.jar	825160101f0da4a10e19b5730c2ae2f99f8c2c7a7211ac05562726c5e97ab91e	Apache-2.0
-production	ch.qos.logback:logback-core:1.5.35	logback-core-1.5.35.jar	d8c38ea6871eefccf769f83e1afd07280e29fa0d1dd281092a77eb77c880ace6	EPL-1.0 OR LGPL-2.1
+production	tools.jackson.core:jackson-databind:3.1.8	jackson-databind-3.1.8.jar	2e7583c96f3eaf11591a727c75278b25a0f1227d29a7c5e8306f252f441bfb58	Apache-2.0
+production	tools.jackson.core:jackson-core:3.1.8	jackson-core-3.1.8.jar	762caa009970e8c35527fcc2cfbde50afed0d6a195ee4a7fac22d80fea72c471	Apache-2.0
+production	org.apache.tomcat.embed:tomcat-embed-websocket:11.0.27	tomcat-embed-websocket-11.0.27.jar	cbcd7ed6d7428fa71af6572d541a3ef74ceff42dfc523273950fe586062dc60f	Apache-2.0
+production	ch.qos.logback:logback-core:1.5.38	logback-core-1.5.38.jar	a855a0fc97b1d06f4efb1c3bba5ebd0eb508d8b58e68e89e4bbc23a85135c883	EPL-1.0 OR LGPL-2.1
 production	com.fasterxml.jackson.core:jackson-annotations:2.22	jackson-annotations-2.22.jar	21ddb598807d3a51a876704eb979d9296e1c6a6f47ab1826ff88c6d6a127a2d0	Apache-2.0
-production	org.apache.tomcat.embed:tomcat-embed-el:11.0.24	tomcat-embed-el-11.0.24.jar	ad0546f12dace008aacce18ba13222137760b310ca719e173d3e13021b9af6c6	Apache-2.0
-production	org.apache.tomcat.embed:tomcat-embed-core:11.0.24	tomcat-embed-core-11.0.24.jar	e7b966dcaac8c5ffa4f10e44031ebf5b71f2123560c08ac8b7120028615aea08	Apache-2.0
+production	org.apache.tomcat.embed:tomcat-embed-el:11.0.27	tomcat-embed-el-11.0.27.jar	206d6c6b1b6ce67b1c9af9ed0f6f43b4dbbc26164dd47bb49b9aad1583191f33	Apache-2.0
+production	org.apache.tomcat.embed:tomcat-embed-core:11.0.27	tomcat-embed-core-11.0.27.jar	b71785ff101c0df501064b3e3b8c4a02e4f9cc3047a7fa686c41fc4edc2f0cb4	Apache-2.0
 production	commons-logging:commons-logging:1.3.6	commons-logging-1.3.6.jar	f8ead8943401081dea0aa824b5b1ba40a0e4ed297a572a0f02258150a0b62357	Apache-2.0
 production	com.vaadin.external:gentyref:1.2.0.vaadin1	gentyref-1.2.0.vaadin1.jar	7fbb7aaa015944f08c0fcf394e4e4e6854ee5a4714c10835adab8d0e4c15c46a	Apache-2.0
 production	com.fasterxml:classmate:1.7.3	classmate-1.7.3.jar	75fbda45456f123fb6e2028a6189442d8d0730b357adce4c0a6d7e789f70669b	Apache-2.0
